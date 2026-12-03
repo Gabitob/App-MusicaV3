@@ -2,3 +2,8 @@
 /.gradle/
 /app/build/
 /build/
+/release-signing.properties
+*.jks
+*.keystore
+*.p12
+*.pfx

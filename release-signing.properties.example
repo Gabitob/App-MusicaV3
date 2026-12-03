@@ -1,0 +1,4 @@
+storeFile=release-keys/motta-release.jks
+storePassword=
+keyAlias=motta-music
+keyPassword=
